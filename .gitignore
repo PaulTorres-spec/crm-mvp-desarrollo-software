@@ -25,3 +25,6 @@ application-local.yml
 # ===== Sistema operativo =====
 Thumbs.db
 .DS_Store
+
+# ===== Copias de entregables descargadas por la app de Claude =====
+Claude outputs/
